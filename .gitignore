@@ -1,0 +1,9 @@
+bin/
+*.db
+*.db-*
+.DS_Store
+*.swp
+*.swo
+backups/
+.idea/
+*.log
